@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Nazmul Hasan</h1>
 <h3 align="center">A passionate Software Engineer from Bangladesh</h3>
 
-<ing align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nazmulhasan19&label=Profile%20views&color=0e75b6&style=flat" alt="nazmulhasan19" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=ashutosh-pmishra&label=Profile%20views&color=0e75b6&style=flat" alt="ashutosh-pmishra" /> </p>
 
 - 🌱 I’m currently learning **JavaScript, html, Java**
 
